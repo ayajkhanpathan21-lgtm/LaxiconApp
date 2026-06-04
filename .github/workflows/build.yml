@@ -30,6 +30,7 @@ jobs:
           sed -i 's/source.include_exts = py,png,jpg,kv,atlas/source.include_exts = py,png,jpg,kv,atlas,ttf/g' buildozer.spec
           sed -i 's/title = My Application/title = Lexicon AI/g' buildozer.spec
           sed -i 's/package.name = myapp/package.name = lexicon/g' buildozer.spec
+          sed -i 's/#android.accept_sdk_license = False/android.accept_sdk_license = True/g' buildozer.spec
 
       - name: Build Android APK
         run: buildozer android debug
